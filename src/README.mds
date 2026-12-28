@@ -1,41 +1,52 @@
-doc "Awesome Name" {
+doc "Awesome Electron" {
   badges [
     custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | > A curated list of awesome resources for developing applications with Electron, a framework that allows you to build cross-platform desktop apps using web technologies.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Official Documentation" {
+    | - [Electron Official Documentation](https://www.electronjs.org/docs): The official documentation provided by the Electron team.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Tutorials and Guides" {
+    | - [Electron API Demos](https://github.com/electron/electron-api-demos): A comprehensive set of Electron API demos, covering various aspects of Electron development.
+    | - [Electron Fiddle](https://github.com/electron/fiddle): An interactive Electron playground to quickly prototype, test, and debug your Electron applications.
+    | - [Electron Forge](https://www.electronforge.io/): A complete toolkit to build, release, and publish applications using Electron.
+    | - [Building Cross-Platform Desktop Apps with Electron](https://www.tutorialspoint.com/electron/index.htm): A step-by-step tutorial on building cross-platform desktop applications with Electron.
   }
 
-  section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+  section "Boilerplates and Starter Kits" {
+    | - [Electron React Boilerplate](https://github.com/electron-react-boilerplate/electron-react-boilerplate): A foundation for building cross-platform desktop applications using Electron and React.
+    | - [Electron Vue Boilerplate](https://github.com/SimulatedGREG/electron-vue): A boilerplate for building Electron applications with Vue.js.
+    | - [Electron Boilerplate](https://github.com/szwacz/electron-boilerplate): A minimalistic boilerplate to kick-start Electron development.
+  }
+
+  section "Libraries and Tools" {
+    | - [Electron Builder](https://www.electron.build/): A complete solution to package and build a ready-to-distribute Electron app.
+    | - [Electron Packager](https://github.com/electron/electron-packager): Package your Electron app into OS-specific bundles (.app, .exe, etc.).
+    | - [Electron Store](https://github.com/sindresorhus/electron-store): Simple data persistence for your Electron app.
+    | - [Electron Reload](https://github.com/sindresorhus/electron-reload): Automatically reload Electron app on file changes during development.
+    | - [electron-devtools-installer](https://github.com/MarshallOfSound/electron-devtools-installer): Install Chrome DevTools extensions into Electron.
+    | - [Spectron](https://www.electronjs.org/spectron): Testing framework for Electron apps based on WebDriver.
+  }
+
+  section "Community and Support" {
+    | - [Electron Forum](https://discuss.atom.io/c/electron): Official forum for discussing Electron development.
+    | - [Electron Reddit](https://www.reddit.com/r/electronjs/): A community-driven subreddit for sharing news, articles, and questions related to Electron.
+    | - [Electron Discord](https://discord.com/invite/electron): Join the Electron community on Discord to connect with other developers and get help.
+  }
+
+  section "Additional Resources" {
+    | - [Electron API Demos App](https://github.com/hokein/electron-sample-apps/tree/master/api/demos): An Electron app showcasing the usage of various Electron APIs.
   }
 
   section "Contribute" {
@@ -46,16 +57,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
